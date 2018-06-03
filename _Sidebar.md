@@ -4,5 +4,5 @@
 
 - [Modellen](rest-api-modellen)
   - [Person](REST-API-Modellen:-Person)
-  - [Group](REST-API-Modellen:-Group)
+  - [Group](rest-api/modellen/group)
   - [GroupCategory](REST-API-Modellen:-GroupCategory)
