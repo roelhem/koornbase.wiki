@@ -1,6 +1,6 @@
 ### [Home](home)
 
-### [REST-API documentatie](rest-api-documentatie)
+### [REST-API documentatie](REST-API documentatie)
 
 - [Modellen](modellen)
   - [`Person`](person-rest-api-documentatie)
