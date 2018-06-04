@@ -1,8 +1,8 @@
 ### [Home](home)
 
-### [REST-API documentatie](rest-api-documentatie)
+### [REST-API documentatie](rest-api)
 
-- [Modellen](rest-api-modellen)
-  - [Person](REST-API-Modellen:-Person)
+- [Modellen](rest-api/modellen)
+  - [Person](rest-api/modellen/person)
   - [Group](rest-api/modellen/group)
-  - [GroupCategory](REST-API-Modellen:-GroupCategory)
+  - [GroupCategory](rest-api/modellen/group-category)
